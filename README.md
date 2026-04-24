@@ -44,6 +44,12 @@ https://thedevopstooling.com/kubernetes-tutorial/
 
 ---
 
+## 📊 Dashboards & Observability
+
+- [KubeStellar Console](https://console.kubestellar.io) — Open source AI-powered multi-cluster Kubernetes dashboard with real-time observability, AI-guided operations, and 20+ CNCF integrations (Argo, Kyverno, Prometheus, Grafana, Istio, Flux, Falco, OPA/Gatekeeper). CNCF Sandbox project. ([GitHub](https://github.com/kubestellar/console))
+
+---
+
 ## 🤝 Contributing
 
 Pull Requests are welcome.  
